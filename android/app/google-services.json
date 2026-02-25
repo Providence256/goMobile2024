@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "269094461499",
+    "project_id": "go-mobile-23cac",
+    "storage_bucket": "go-mobile-23cac.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269094461499:android:ec3df911e8b1f29eebbc1e",
+        "android_client_info": {
+          "package_name": "com.providence.go_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChySVAEqY8jV83VzVv_97GLt3G2DliqDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
